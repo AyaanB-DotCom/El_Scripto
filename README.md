@@ -1,5 +1,8 @@
 # El_Scripto
 
+
+<img width="2384" height="1388" alt="elscripto-clean" src="https://github.com/user-attachments/assets/30e9892f-0743-4118-917c-b261ada1cbc7" />
+
 **Offline triage for code you have not run yet.**
 
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-2ea043)
